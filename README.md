@@ -1,5 +1,9 @@
-# Laporan mingguan portofolio saham
+# Laporan portofolio saham
 
-- `index.html` halaman ringkas untuk pemilik dana, dibuka di HP. Membaca `data/ringkas.json` (teks awam per minggu) dan `data/paket.json` (grafik).
-- `rinci.html` versi lengkap, membaca `data/paket.json`.
-- Draf minggu baru ditaruh di `data/ringkas-draft.json` dan `data/draft.json`, dilihat lewat `?draft`. Setelah dicek, keduanya disalin menjadi `ringkas.json` dan `paket.json`.
+Laporan mingguan untuk pemilik dana, dibuka di https://raihanmsyufie.github.io/laporan-porto-74071611/
+
+- `index.html` adalah halaman laporan. Semua angka dan cerita dibaca dari `data/porto.json`.
+- `alat/perbarui.py` mengambil harga penutupan terbaru lalu menghitung ulang nilai portofolio. Dengan `--cek`, skrip ini hanya mencocokkan kas, jumlah saham, dan nilai tiap minggu dengan riwayat transaksi.
+- `rinci.html` mengalihkan tautan lama ke halaman utama.
+
+Situs hanya diperbarui kalau pemeriksaan `--cek` lolos.
