@@ -1,0 +1,952 @@
+{
+ "awal": {
+  "tanggal": "2026-11-06",
+  "nilai": 12209100,
+  "ihsg": 5050.43,
+  "kas": 75600,
+  "saham": [
+   {
+    "kode": "ASII",
+    "lot": 5,
+    "harga": 5000,
+    "nilai": 2500000
+   },
+   {
+    "kode": "TLKM",
+    "lot": 10,
+    "harga": 1980,
+    "nilai": 1980000
+   },
+   {
+    "kode": "ANTM",
+    "lot": 6,
+    "harga": 2690,
+    "nilai": 1614000
+   },
+   {
+    "kode": "POWR",
+    "lot": 10,
+    "harga": 965,
+    "nilai": 965000
+   },
+   {
+    "kode": "SSMS",
+    "lot": 10,
+    "harga": 960,
+    "nilai": 960000
+   },
+   {
+    "kode": "NCKL",
+    "lot": 10,
+    "harga": 725,
+    "nilai": 725000
+   },
+   {
+    "kode": "PGAS",
+    "lot": 5,
+    "harga": 1430,
+    "nilai": 715000
+   },
+   {
+    "kode": "DSSA",
+    "lot": 10,
+    "harga": 600,
+    "nilai": 600000
+   },
+   {
+    "kode": "MARK",
+    "lot": 5,
+    "harga": 995,
+    "nilai": 497500
+   },
+   {
+    "kode": "TOWR",
+    "lot": 10,
+    "harga": 352,
+    "nilai": 352000
+   },
+   {
+    "kode": "MTLA",
+    "lot": 5,
+    "harga": 700,
+    "nilai": 350000
+   },
+   {
+    "kode": "PPGL",
+    "lot": 10,
+    "harga": 280,
+    "nilai": 280000
+   },
+   {
+    "kode": "MDKI",
+    "lot": 10,
+    "harga": 177,
+    "nilai": 177000
+   },
+   {
+    "kode": "SPTO",
+    "lot": 3,
+    "harga": 590,
+    "nilai": 177000
+   },
+   {
+    "kode": "INET",
+    "lot": 11,
+    "harga": 158,
+    "nilai": 173800
+   },
+   {
+    "kode": "DEWA",
+    "lot": 3,
+    "harga": 224,
+    "nilai": 67200
+   }
+  ]
+ },
+ "harian": [
+  [
+   "2026-11-06",
+   12209100,
+   5050.43
+  ],
+  [
+   "2026-11-09",
+   12337435,
+   5073.77
+  ],
+  [
+   "2026-11-10",
+   12270110,
+   5125.73
+  ],
+  [
+   "2026-11-11",
+   12336110,
+   5115.04
+  ],
+  [
+   "2026-11-12",
+   12608110,
+   5250.9
+  ],
+  [
+   "2026-11-13",
+   12758456,
+   5344.41
+  ],
+  [
+   "2026-11-16",
+   12461644,
+   5320.98
+  ],
+  [
+   "2026-11-17",
+   12580144,
+   5304.75
+  ],
+  [
+   "2026-11-18",
+   12473644,
+   5247.88
+  ],
+  [
+   "2026-11-19",
+   12453144,
+   5194.14
+  ],
+  [
+   "2026-11-20",
+   12418144,
+   5146.33
+  ],
+  [
+   "2026-11-23",
+   12281144,
+   5215.85
+  ],
+  [
+   "2026-11-24",
+   12382644,
+   5241.59
+  ],
+  [
+   "2026-11-25",
+   12426992,
+   5197.61
+  ],
+  [
+   "2026-11-26",
+   12554340,
+   5242.17
+  ],
+  [
+   "2026-11-27",
+   12733020,
+   5338.46
+  ],
+  [
+   "2026-11-30",
+   12663032,
+   5394.3
+  ],
+  [
+   "2026-12-01",
+   12800376,
+   5476.18
+  ],
+  [
+   "2026-12-02",
+   12652386,
+   5434.58
+  ],
+  [
+   "2026-12-03",
+   12707228,
+   5413.14
+  ],
+  [
+   "2026-12-04",
+   12794116,
+   5410.69
+  ],
+  [
+   "2026-12-07",
+   12596950,
+   5358.0
+  ],
+  [
+   "2026-12-08",
+   12598968,
+   5352.62
+  ],
+  [
+   "2026-12-09",
+   12448804,
+   5262.6
+  ],
+  [
+   "2026-12-10",
+   12584000,
+   5312.35
+  ],
+  [
+   "2026-12-11",
+   12403840,
+   5194.49
+  ],
+  [
+   "2026-12-14",
+   12374774,
+   5170.5
+  ],
+  [
+   "2026-12-15",
+   12184944,
+   5120.5
+  ],
+  [
+   "2026-12-16",
+   12015048,
+   5076.0
+  ],
+  [
+   "2026-12-17",
+   11994010,
+   5061.28
+  ],
+  [
+   "2026-12-18",
+   12186274,
+   5191.5
+  ],
+  [
+   "2026-12-21",
+   12111510,
+   5191.83
+  ],
+  [
+   "2026-12-22",
+   11993052,
+   5186.45
+  ],
+  [
+   "2026-12-23",
+   12011184,
+   5189.21
+  ]
+ ],
+ "posisi": [
+  {
+   "kode": "ULTJ",
+   "nama": "Ultrajaya Milk Industry",
+   "usaha": "Susu dan teh kemasan",
+   "lot": 11,
+   "rata": 1987.97,
+   "harga": 1975,
+   "batas": 1630,
+   "alasan": "Kenaikan harganya setahun terakhir 52,6%, peringkat 2 dari 24 calon. Naik turunnya paling tenang di antara 5 teratas."
+  },
+  {
+   "kode": "INDF",
+   "nama": "Indofood Sukses Makmur",
+   "usaha": "Mi instan, tepung, makanan kemasan",
+   "lot": 3,
+   "rata": 6885.31,
+   "harga": 7250,
+   "batas": 6100,
+   "alasan": "Sudah dipegang sejak November dan masih masuk 12 besar, jadi dipertahankan. Harganya paling tenang di antara semua saham yang dipegang.",
+   "batas_perkiraan": true
+  },
+  {
+   "kode": "AADI",
+   "nama": "Adaro Andalan Indonesia",
+   "usaha": "Tambang batu bara",
+   "lot": 2,
+   "rata": 10390.56,
+   "harga": 9050,
+   "batas": 7525,
+   "alasan": "Kenaikan harganya setahun terakhir 39,4%, peringkat 5. Saham ini juga membagikan dividen Rp236.548 pada 11 Desember."
+  },
+  {
+   "kode": "DMAS",
+   "nama": "Puradelta Lestari",
+   "usaha": "Kawasan industri",
+   "lot": 100,
+   "rata": 155.23,
+   "harga": 153,
+   "batas": 127,
+   "alasan": "Kenaikan harganya setahun terakhir 62,1%, peringkat 1 dari 24 calon."
+  },
+  {
+   "kode": "AKRA",
+   "nama": "AKR Corporindo",
+   "usaha": "Distribusi BBM dan bahan kimia",
+   "lot": 11,
+   "rata": 1276.91,
+   "harga": 1200,
+   "batas": 995,
+   "alasan": "Sudah dipegang sejak November dan masih masuk 12 besar. Jumlahnya dikurangi 6 lot pada 22 Desember.",
+   "batas_perkiraan": true
+  },
+  {
+   "kode": "TAPG",
+   "nama": "Triputra Agro Persada",
+   "usaha": "Kebun sawit",
+   "lot": 5,
+   "rata": 1857.78,
+   "harga": 1685,
+   "batas": 1425,
+   "alasan": "Sisa dari cara lama. Naik turunnya sedikit di atas batas cara baru, jadi separuh sudah dijual dan sisanya dinilai ulang Februari."
+  },
+  {
+   "kode": "ANTM",
+   "nama": "Aneka Tambang",
+   "usaha": "Tambang emas dan nikel",
+   "lot": 3,
+   "rata": 2804.2,
+   "harga": 2530,
+   "batas": 2120,
+   "alasan": "Sisa dari cara lama. Naik turunnya terlalu besar untuk cara baru, jadi separuh sudah dijual dan sisanya dinilai ulang Februari.",
+   "batas_perkiraan": true
+  },
+  {
+   "kode": "ERAA",
+   "nama": "Erajaya Swasembada",
+   "usaha": "Toko dan distributor HP",
+   "lot": 13,
+   "rata": 468.7,
+   "harga": 466,
+   "batas": 388,
+   "alasan": "Kenaikan harganya setahun terakhir 40,7%, peringkat 4 dari 24 calon.",
+   "batas_perkiraan": true
+  },
+  {
+   "kode": "INTP",
+   "nama": "Indocement Tunggal Prakarsa",
+   "usaha": "Semen Tiga Roda",
+   "lot": 1,
+   "rata": 5933.88,
+   "harga": 5900,
+   "batas": 5050,
+   "alasan": "Sisa dari cara lama. Transaksi hariannya terlalu sepi untuk cara baru, jadi sebagian besar sudah dijual dan sisanya dinilai ulang Februari.",
+   "batas_perkiraan": true
+  },
+  {
+   "kode": "PPGL",
+   "nama": "Prima Globalindo Logistik",
+   "usaha": "Logistik, sisa 66 lembar yang akan dijual",
+   "lot": 0.66,
+   "rata": 64.72,
+   "harga": 80,
+   "batas": null,
+   "alasan": "Sisa 66 lembar dari saham lama yang akan dijual."
+  }
+ ],
+ "kas": 201104,
+ "transaksi": [
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "SSMS",
+   "lot": 10,
+   "harga": 965,
+   "bersih": 962588
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "MDKI",
+   "lot": 4,
+   "harga": 176,
+   "bersih": 70224
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "MDKI",
+   "lot": 5,
+   "harga": 176,
+   "bersih": 87780
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "PGAS",
+   "lot": 5,
+   "harga": 1465,
+   "bersih": 730669
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "TLKM",
+   "lot": 10,
+   "harga": 2070,
+   "bersih": 2064825
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "SPTO",
+   "lot": 3,
+   "harga": 590,
+   "bersih": 176558
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "TOWR",
+   "lot": 10,
+   "harga": 364,
+   "bersih": 363090
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "MTLA",
+   "lot": 5,
+   "harga": 675,
+   "bersih": 336656
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "MDKI",
+   "lot": 1,
+   "harga": 176,
+   "bersih": 17556
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "MARK",
+   "lot": 5,
+   "harga": 995,
+   "bersih": 496256
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "INET",
+   "lot": 11,
+   "harga": 177,
+   "bersih": 194213
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "DSSA",
+   "lot": 10,
+   "harga": 635,
+   "bersih": 633413
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "POWR",
+   "lot": 10,
+   "harga": 955,
+   "bersih": 952613
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "DEWA",
+   "lot": 3,
+   "harga": 228,
+   "bersih": 68229
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "ANTM",
+   "lot": 6,
+   "harga": 2750,
+   "bersih": 1645875
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Jual",
+   "kode": "ASII",
+   "lot": 5,
+   "harga": 5025,
+   "bersih": 2506219
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Beli",
+   "kode": "INDF",
+   "lot": 3,
+   "harga": 6875,
+   "bersih": 2065594
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Beli",
+   "kode": "AADI",
+   "lot": 2,
+   "harga": 10375,
+   "bersih": 2078113
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Beli",
+   "kode": "HMSP",
+   "lot": 27,
+   "harga": 660,
+   "bersih": 1784673
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Beli",
+   "kode": "BFIN",
+   "lot": 23,
+   "harga": 725,
+   "bersih": 1670001
+  },
+  {
+   "tgl": "2026-11-09",
+   "sisi": "Beli",
+   "kode": "BBRI",
+   "lot": 6,
+   "harga": 2830,
+   "bersih": 1700547
+  },
+  {
+   "tgl": "2026-11-10",
+   "sisi": "Jual",
+   "kode": "NCKL",
+   "lot": 10,
+   "harga": 730,
+   "bersih": 728175
+  },
+  {
+   "tgl": "2026-11-13",
+   "sisi": "Jual",
+   "kode": "BBRI",
+   "lot": 6,
+   "harga": 3040,
+   "bersih": 1819440
+  },
+  {
+   "tgl": "2026-11-13",
+   "sisi": "Jual",
+   "kode": "HMSP",
+   "lot": 27,
+   "harga": 650,
+   "bersih": 1750613
+  },
+  {
+   "tgl": "2026-11-13",
+   "sisi": "Jual",
+   "kode": "BFIN",
+   "lot": 23,
+   "harga": 800,
+   "bersih": 1835400
+  },
+  {
+   "tgl": "2026-11-13",
+   "sisi": "Beli",
+   "kode": "ANTM",
+   "lot": 7,
+   "harga": 2800,
+   "bersih": 1962940
+  },
+  {
+   "tgl": "2026-11-13",
+   "sisi": "Beli",
+   "kode": "INTP",
+   "lot": 3,
+   "harga": 5925,
+   "bersih": 1780166
+  },
+  {
+   "tgl": "2026-11-16",
+   "sisi": "Beli",
+   "kode": "AKRA",
+   "lot": 17,
+   "harga": 1275,
+   "bersih": 2170751
+  },
+  {
+   "tgl": "2026-11-16",
+   "sisi": "Beli",
+   "kode": "TAPG",
+   "lot": 11,
+   "harga": 1855,
+   "bersih": 2043561
+  },
+  {
+   "tgl": "2026-12-10",
+   "sisi": "Jual",
+   "kode": "PPGL",
+   "lot": 16,
+   "harga": 102,
+   "bersih": 162792
+  },
+  {
+   "tgl": "2026-12-22",
+   "sisi": "Jual",
+   "kode": "INTP",
+   "lot": 2,
+   "harga": 5950,
+   "bersih": 1187025
+  },
+  {
+   "tgl": "2026-12-22",
+   "sisi": "Jual",
+   "kode": "ANTM",
+   "lot": 4,
+   "harga": 2560,
+   "bersih": 1021440
+  },
+  {
+   "tgl": "2026-12-22",
+   "sisi": "Jual",
+   "kode": "TAPG",
+   "lot": 6,
+   "harga": 1670,
+   "bersih": 999495
+  },
+  {
+   "tgl": "2026-12-22",
+   "sisi": "Jual",
+   "kode": "AKRA",
+   "lot": 6,
+   "harga": 1185,
+   "bersih": 709223
+  },
+  {
+   "tgl": "2026-12-22",
+   "sisi": "Beli",
+   "kode": "ERAA",
+   "lot": 13,
+   "harga": 468,
+   "bersih": 609313
+  },
+  {
+   "tgl": "2026-12-22",
+   "sisi": "Beli",
+   "kode": "DMAS",
+   "lot": 100,
+   "harga": 155,
+   "bersih": 1552325
+  },
+  {
+   "tgl": "2026-12-22",
+   "sisi": "Beli",
+   "kode": "ULTJ",
+   "lot": 11,
+   "harga": 1985,
+   "bersih": 2186775
+  }
+ ],
+ "lain": [
+  {
+   "tgl": "2026-11-09",
+   "jenis": "Bea meterai",
+   "nilai": -10000
+  },
+  {
+   "tgl": "2026-12-08",
+   "jenis": "Biaya data bursa",
+   "nilai": -16650
+  },
+  {
+   "tgl": "2026-12-11",
+   "jenis": "Dividen AADI",
+   "nilai": 236548
+  }
+ ],
+ "rencana": [
+  {
+   "kapan": "Setiap akhir pekan",
+   "isi": "Ringkasan minggu itu ditambahkan ke halaman ini."
+  },
+  {
+   "kapan": "16 Februari 2027",
+   "isi": "Separuh portofolio yang masih memakai cara lama dinilai ulang dan pindah ke cara baru."
+  },
+  {
+   "kapan": "April 2027",
+   "isi": "Separuh yang lain dinilai ulang. Setelah itu tiap separuh dinilai ulang tiga bulan sekali."
+  }
+ ],
+ "pencarian": [
+  [
+   "Saham paling aktif di bursa",
+   191,
+   "daftar awal"
+  ],
+  [
+   "Bukan bank dan perusahaan keuangan",
+   174,
+   "sesuai permintaan pemilik dana"
+  ],
+  [
+   "Punya data harga setahun",
+   172,
+   ""
+  ],
+  [
+   "Transaksi hariannya minimal Rp10 miliar",
+   87,
+   "supaya mudah dijual"
+  ],
+  [
+   "Harganya minimal Rp100",
+   81,
+   ""
+  ],
+  [
+   "Naik turunnya tidak berlebihan",
+   24,
+   "maksimal 50% setahun"
+  ],
+  [
+   "Diurutkan dari kenaikan setahun, diambil teratas",
+   6,
+   "maksimal 2 saham per sektor dan 2 saham komoditas"
+  ]
+ ],
+ "uji": {
+  "periode": "April 2016 sampai Desember 2026",
+  "baris": [
+   [
+    "Cara baru",
+    6.7,
+    -25.7
+   ],
+   [
+    "Pasar (IHSG)",
+    0.7,
+    -46.3
+   ]
+  ],
+  "terburuk": -33.9
+ },
+ "bonus": [
+  {
+   "tgl": "2026-11-25",
+   "kode": "PPGL",
+   "lembar": 666,
+   "harga": 228
+  }
+ ],
+ "piutang": [
+  {
+   "kode": "AADI",
+   "mulai": "2026-12-04",
+   "cair": "2026-12-11",
+   "nilai": 236548
+  }
+ ],
+ "tutup": {
+  "2026-11-06": {
+   "ANTM": 2690,
+   "ASII": 5000,
+   "DEWA": 224,
+   "DSSA": 600,
+   "INET": 158,
+   "MARK": 995,
+   "MDKI": 177,
+   "MTLA": 700,
+   "NCKL": 725,
+   "PGAS": 1430,
+   "POWR": 965,
+   "PPGL": 280,
+   "SPTO": 590,
+   "SSMS": 960,
+   "TLKM": 1980,
+   "TOWR": 352
+  },
+  "2026-11-13": {
+   "AADI": 10700,
+   "ANTM": 2810,
+   "INDF": 7000,
+   "INTP": 6025,
+   "PPGL": 280
+  },
+  "2026-11-20": {
+   "AADI": 9875,
+   "AKRA": 1300,
+   "ANTM": 2610,
+   "INDF": 7200,
+   "INTP": 6100,
+   "PPGL": 280,
+   "TAPG": 1715
+  },
+  "2026-11-27": {
+   "AADI": 10575,
+   "AKRA": 1295,
+   "ANTM": 2720,
+   "INDF": 7200,
+   "INTP": 6300,
+   "PPGL": 186,
+   "TAPG": 1730
+  },
+  "2026-12-04": {
+   "AADI": 9950,
+   "AKRA": 1280,
+   "ANTM": 2770,
+   "INDF": 7425,
+   "INTP": 6275,
+   "PPGL": 114,
+   "TAPG": 1730
+  },
+  "2026-12-11": {
+   "AADI": 9125,
+   "AKRA": 1245,
+   "ANTM": 2710,
+   "INDF": 7550,
+   "INTP": 6175,
+   "PPGL": 91,
+   "TAPG": 1645
+  },
+  "2026-12-18": {
+   "AADI": 9250,
+   "AKRA": 1195,
+   "ANTM": 2580,
+   "INDF": 7400,
+   "INTP": 5975,
+   "PPGL": 90,
+   "TAPG": 1680
+  },
+  "2026-12-23": {
+   "AADI": 9050,
+   "AKRA": 1200,
+   "ANTM": 2530,
+   "DMAS": 153,
+   "ERAA": 466,
+   "INDF": 7250,
+   "INTP": 5900,
+   "PPGL": 80,
+   "TAPG": 1685,
+   "ULTJ": 1975
+  }
+ },
+ "nama": {
+  "ASII": "Astra International",
+  "TLKM": "Telkom Indonesia",
+  "POWR": "Cikarang Listrindo",
+  "SSMS": "Sawit Sumbermas Sarana",
+  "NCKL": "Trimegah Bangun Persada",
+  "PGAS": "Perusahaan Gas Negara",
+  "DSSA": "Dian Swastatika Sentosa",
+  "MARK": "Mark Dynamics Indonesia",
+  "TOWR": "Sarana Menara Nusantara",
+  "MTLA": "Metropolitan Land",
+  "MDKI": "Emdeki Utama",
+  "SPTO": "Surya Pertiwi",
+  "INET": "Sinergi Inti Andalan Prima",
+  "DEWA": "Darma Henwa",
+  "BBRI": "Bank Rakyat Indonesia",
+  "BFIN": "BFI Finance Indonesia",
+  "HMSP": "HM Sampoerna"
+ },
+ "minggu": [
+  {
+   "akhir": "2026-12-23",
+   "judul": "Cara memilih saham diganti",
+   "isi": [
+    "Pada 22 Desember, separuh portofolio pindah ke cara baru yang sudah diuji pada data 10 tahun. Separuh lagi menyusul pertengahan Februari 2027.",
+    "Cara lama diganti karena sampai 21 Desember portofolio turun 0,8% sejak awal, padahal pasar naik 2,8%. Tiga dari enam saham utamanya bergantung pada harga komoditas dan sering turun bersamaan.",
+    "Setiap saham sekarang punya batas jual otomatis. Minggu ini tidak ada yang menyentuh batas itu. Bursa libur 24 dan 25 Desember."
+   ]
+  },
+  {
+   "akhir": "2026-12-18",
+   "judul": "Portofolio turun saat pasar hampir tidak bergerak",
+   "isi": [
+    "Aneka Tambang dan AKR Corporindo turun paling banyak. Penurunan keduanya mengurangi nilai portofolio Rp176 ribu.",
+    "Bank Indonesia menaikkan suku bunga acuan menjadi 6,25% pada 16 Desember. Pasar sempat turun, lalu naik lagi 2,6% pada hari Jumat.",
+    "Tidak ada saham yang dibeli atau dijual minggu ini."
+   ]
+  },
+  {
+   "akhir": "2026-12-11",
+   "judul": "Pasar turun 4%, portofolio turun lebih sedikit",
+   "isi": [
+    "Adaro Andalan dan Triputra Agro turun paling banyak. Indofood naik dan menahan sebagian penurunan itu.",
+    "Saham Prima Globalindo akhirnya terjual pada 10 Desember, 1.600 lembar di harga Rp102. Sisanya 66 lembar.",
+    "Dividen Adaro Andalan sebesar Rp236.548 masuk ke akun pada 11 Desember. Nilainya sudah dihitung sejak 4 Desember, saat hak atas dividen itu tercatat."
+   ]
+  },
+  {
+   "akhir": "2026-12-04",
+   "judul": "Dividen menutup turunnya Prima Globalindo",
+   "isi": [
+    "Nilai portofolio sempat mencapai Rp12,80 juta pada 1 Desember, tertinggi sejak awal.",
+    "Hak atas dividen Adaro Andalan Rp236.548 mulai dihitung pada 4 Desember. Harga sahamnya turun pada hari yang sama, tetapi lebih kecil dari dividennya.",
+    "Prima Globalindo turun dari Rp186 menjadi Rp114 per lembar. Order jualnya sudah dipasang, tetapi belum ada pembeli di harga itu."
+   ]
+  },
+  {
+   "akhir": "2026-11-27",
+   "judul": "Lima dari enam saham utama tidak turun",
+   "isi": [
+    "Adaro Andalan, Aneka Tambang, dan Indocement naik paling banyak. Hanya AKR Corporindo yang turun tipis.",
+    "Prima Globalindo diperdagangkan lagi pada 24 November setelah dihentikan bursa sejak 7 September. Harganya langsung turun sekitar 10% setiap hari.",
+    "Pada 25 November masuk 666 lembar saham bonus Prima Globalindo senilai Rp151.848. Tanpa saham bonus itu, kenaikan minggu ini 1,3%."
+   ]
+  },
+  {
+   "akhir": "2026-11-20",
+   "judul": "Saham komoditas turun bersamaan",
+   "isi": [
+    "Adaro Andalan, Triputra Agro, dan Aneka Tambang masing-masing turun sekitar 7%. Ketiganya mengurangi nilai portofolio Rp462 ribu.",
+    "Indofood, AKR Corporindo, dan Indocement naik, sehingga portofolio turun lebih sedikit daripada pasar.",
+    "AKR Corporindo dan Triputra Agro baru dibeli pada 16 November. Dengan itu, enam saham utama sudah lengkap."
+   ]
+  },
+  {
+   "akhir": "2026-11-13",
+   "judul": "Saham lama diganti",
+   "isi": [
+    "Lima belas dari enam belas saham lama dijual, lalu diganti saham pilihan baru. Prima Globalindo belum bisa dijual karena perdagangannya masih dihentikan bursa.",
+    "Saham bank dan perusahaan pembiayaan sempat dibeli pada 9 November, lalu dijual seluruhnya pada 13 November sesuai permintaan. Penjualan itu menghasilkan untung Rp284 ribu.",
+    "Nilai portofolio naik, tetapi masih di bawah kenaikan pasar."
+   ]
+  }
+ ]
+}
