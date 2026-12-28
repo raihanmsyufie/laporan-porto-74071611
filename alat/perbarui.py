@@ -11,7 +11,9 @@ Script juga mengisi tutup[<hari bursa terakhir minggu itu>] untuk hitungan mingg
 Cerita mingguan ditulis tangan di minggu[] ({akhir, judul, isi}, terbaru di atas), dengan akhir
 sama dengan tanggal di tutup. Minggu tanpa cerita tetap tampil dengan angkanya saja.
 bonus[] = saham bonus yang masuk akun. piutang[] = dividen yang sudah jadi hak tetapi belum cair,
-isi sejak ex date supaya nilai tidak terlihat turun. Halaman menghitung sisanya sendiri."""
+isi sejak ex date supaya nilai tidak terlihat turun. Halaman menghitung sisanya sendiri.
+dasar dan harga_harian (rasio dan grafik tiap saham) diisi alat/rasio.py. Jalankan skrip itu
+kalau ada saham baru atau laporan keuangan baru."""
 import json, sys, math, pathlib, datetime as dt
 F = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'porto.json'
 D = json.loads(F.read_text(encoding='utf-8'))
@@ -95,6 +97,8 @@ for t in baru:
         for m in D['minggu']:
             if m['akhir'] == lama: m['akhir'] = tg
     D['tutup'][tg] = harga
+    for p in D['posisi']:
+        if p['lot'] >= 1: D.setdefault('harga_harian', {}).setdefault(p['kode'], []).append([tg, round(harga[p['kode']])])
     print(tg, D['harian'][-1])
 if cek(): F.write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding='utf-8'); print('Tersimpan.')
 else: sys.exit('File tidak diubah.')
